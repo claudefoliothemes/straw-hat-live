@@ -1,0 +1,24 @@
+{
+  "name": "straw-hat-live",
+  "version": "0.1.0",
+  "description": "An unofficial One Piece fan theme with Luffy drawn as fan art, not affiliated with Eiichiro Oda, Shueisha, or Toei Animation. All of the art is original and drawn live on your graphics card. The open sea near sunset, seen from the deck of a plain wooden sailing ship: a warm sky, big piled clouds, rolling waves, a few gulls, and a small island with one palm. Right of the chat Luffy stands on the bow rail in his straw hat, red vest, and blue shorts, with a big grin. One rubber arm stretches all the way across the window, behind the chat, to grip the mast, and it sags and bounces a little. The other arm is free: move the pointer and its fist drifts toward it, stretching as it goes, then eases back when the pointer leaves. Press and he throws a punch: the fist winds back, shoots out to where you pressed with a small star, and snaps back with a wobble. Now and then he throws a couple by himself. Left of the chat the mast stands with its sail furled and a plain red flag, beside a barrel and a big piece of meat on the bone on a crate. He is the only character, and there are no emblems, logos, or lettering. The art is dim behind the chat so text stays easy to read. With quiet sound: waves and gulls.",
+  "author": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "homepage": "https://github.com/claudefoliothemes/straw-hat-live",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop",
+    "fan-theme",
+    "anime",
+    "pirate",
+    "sea",
+    "sunset",
+    "ship",
+    "live",
+    "shader"
+  ],
+  "repository": "https://github.com/claudefoliothemes/straw-hat-live"
+}

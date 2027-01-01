@@ -1,0 +1,17 @@
+{
+  "name": "straw-hat-live",
+  "owner": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "metadata": {
+    "description": "An unofficial fan theme for the Claude Code desktop app: the open sea near sunset with Luffy on the bow of a ship and his rubber arms stretched across the window, fan art after One Piece."
+  },
+  "plugins": [
+    {
+      "name": "straw-hat-live",
+      "source": "./",
+      "description": "An unofficial fan theme: the open sea near sunset with Luffy on the bow of a ship and his rubber arms stretched across the window, fan art after One Piece."
+    }
+  ]
+}
